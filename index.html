@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computational Catalysis Group, Sofia University</title>
+<meta name="description" content="Computational catalysis research group in Sofia, Bulgaria.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#f7f9fb;--ink:#14263d;--muted:#52647a;--line:#cfd9e4;--accent:#1f5fbf;--hot:#b3541e}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#101c2c;--ink:#e6edf5;--muted:#a3b4c8;--line:#2c3e56;--accent:#83b4ff;--hot:#f0a06a}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.6 "IBM Plex Sans",system-ui,sans-serif}
+.wrap{max-width:62rem;margin:auto;padding:0 1.25rem}
+a{color:var(--accent)}
+nav{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding-top:1.25rem}
+nav strong{margin-right:auto}
+h1{font-size:clamp(2.2rem,6vw,3.8rem);line-height:1.08;margin:3.5rem 0 1rem;max-width:16ch}
+h2{font-size:1.6rem;margin:0 0 1rem}
+h3{font-size:1.1rem;margin:0}
+p{max-width:65ch;margin:.4rem 0 1rem}
+section{border-top:1px solid var(--line);padding:3rem 0}
+figure{margin:2rem 0 3rem}
+svg{width:100%;height:auto}
+figcaption,.muted{color:var(--muted);font-size:.9rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:2rem}
+li{margin-bottom:.8rem}
+footer{border-top:1px solid var(--line);padding:1.5rem 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<nav>
+  <strong>CCG Sofia</strong>
+  <a href="#research">Research</a>
+  <a href="#people">People</a>
+  <a href="#publications">Publications</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<header>
+  <h1>Computational Catalysis Group</h1>
+  <p>Faculty of Chemistry and Pharmacy, Sofia University “St. Kliment Ohridski”. Led by Prof. Georgi N. Vayssilov, we use density functional theory (DFT) to understand catalysts and adsorbents at the molecular level.</p>
+  <figure>
+    <svg viewBox="0 0 800 230" role="img" aria-label="Schematic energy profile: a catalyst lowers the reaction barrier">
+      <path d="M10 150H90C190 150 240 15 340 15S500 200 600 200H790" fill="none" stroke="var(--muted)" stroke-width="2" stroke-dasharray="7 7"/>
+      <path d="M10 150H90C150 150 160 90 220 90S290 175 340 175S420 115 480 115S550 200 620 200H790" fill="none" stroke="var(--hot)" stroke-width="4"/>
+      <g fill="var(--ink)" font-size="17"><text x="10" y="175">Reactants</text><text x="710" y="223">Products</text></g>
+    </svg>
+    <figcaption>Schematic energy profile: without a catalyst (dashed) and with one (solid).</figcaption>
+  </figure>
+</header>
+
+<section id="research">
+  <h2>Research</h2>
+  <p>We clarify the structure of heterogeneous catalysts, identify their active sites and work out reaction mechanisms, often together with experimental partners.</p>
+  <div class="grid">
+    <div><h3>Materials</h3><p>Zeolites, metal oxides, metal surfaces and nanoparticles, and metal-organic frameworks (MOFs), including 2D conducting MOFs.</p></div>
+    <div><h3>Clean air and energy</h3><p>Conversion of exhaust gases, storage of CO₂, CH₄ and NOₓ, green hydrogen and nitrogen fixation, with less precious metal.</p></div>
+    <div><h3>Spectroscopy</h3><p>Linking observed IR and NMR features to specific surface species such as carbonates, nitrates and hydroxyls.</p></div>
+  </div>
+</section>
+
+<section id="people">
+  <h2>People</h2>
+  <div class="grid">
+    <div><h3>Prof. Georgi N. Vayssilov</h3><p class="muted">Group leader</p></div>
+    <div><h3>Prof. H. A. Aleksandrov</h3><p class="muted">Zeolites, metal oxides, metal surfaces and nanoparticles</p></div>
+    <div><h3>Prof. P. St. Petkov</h3><p class="muted">Zeolites, metal oxides and MOFs</p></div>
+    <div><h3>Assoc. Prof. I. Z. Koleva</h3><p class="muted">L’Oréal-UNESCO Prize for Women in Science, 2020</p></div>
+    <div><h3>Assist. Prof. K. Simeonova</h3><p class="muted"></p></div>
+    <div><h3>S. P. Gramatikov</h3><p class="muted">PhD student</p></div>
+  </div>
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p>The group has published 225 articles, cited more than 7,700 times, with 13 marked “Highly cited” in Web of Science.</p>
+  <p>Our journals include <em>Nature, Nature Materials, Nature Communications, Angewandte Chemie, Journal of the American Chemical Society, ACS Catalysis</em> and <em>Journal of Catalysis</em>.</p>
+  <h3>Collaborations</h3>
+  <p>We work with research groups in Germany, Spain, France, the USA, China, Thailand, South Korea and other countries.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact and joining the group</h2>
+  <p>Students and researchers interested in computational catalysis are welcome to write to us with a short CV.</p>
+  <p>Faculty of Chemistry and Pharmacy, Sofia University “St. Kliment Ohridski”<br>1 James Bourchier Blvd., 1164 Sofia, Bulgaria</p>
+</section>
+
+<footer class="muted">Computational Catalysis Group, Sofia University</footer>
+</div>
+</body>
+</html>
